@@ -1,7 +1,7 @@
 {
   "item": [
     {
-      "id": "8d149424-8c0f-40f0-9b49-77b6b554367a",
+      "id": "69f85e5c-b8d2-415e-9389-4cd5b5c4e104",
       "name": "Fetch an authority by ID",
       "request": {
         "name": "Fetch an authority by ID",
@@ -34,7 +34,7 @@
       },
       "response": [
         {
-          "id": "0be28090-d7ab-4be9-93d4-5aeaa2af7a13",
+          "id": "a50d66c3-65e0-4469-a3c0-5a02cded0984",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -66,7 +66,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "359c21cc-bf4c-4bc7-beff-3697d0fa715c",
+          "id": "756685a6-0cea-4f62-a31f-e8080851a3f3",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -98,7 +98,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "6bfd93f2-f7bd-4f44-be34-bd047f4f8faf",
+          "id": "41950b22-f73e-469d-91d5-d1930474d343",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -130,7 +130,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "fb46b010-9860-44de-94dd-4371f6717a8f",
+          "id": "7f6e0abd-4d1d-4168-a93c-2d0834f90879",
           "name": "Not Found",
           "originalRequest": {
             "url": {
@@ -162,7 +162,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "0e7143ff-0f76-4af2-b456-17b901579b33",
+          "id": "aff3a67b-8ed8-4a02-97a8-73ba2dc583e9",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -197,7 +197,7 @@
       "event": []
     },
     {
-      "id": "078554a7-310a-49c9-91df-8aeec29fee21",
+      "id": "d93db8d6-50f1-42b4-8098-cd239b00c532",
       "name": "Fetches entities by their IDs",
       "request": {
         "name": "Fetches entities by their IDs",
@@ -230,7 +230,7 @@
       },
       "response": [
         {
-          "id": "be2aeb68-eed4-47d9-b733-3c47b43ae1c9",
+          "id": "1fd8394a-f8d4-4607-b0a9-a131893a25a2",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -262,7 +262,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "e95c2260-6fbd-4fcb-a21f-cb374ef66e2c",
+          "id": "d54820a7-1861-41e8-8983-e3887c02f35d",
           "name": "Bad Request",
           "originalRequest": {
             "url": {
@@ -294,7 +294,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "ba91ed5e-772e-4105-b670-299f76c92f6b",
+          "id": "2e68617f-fee8-4c9d-9f62-d085659c3721",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -326,7 +326,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "5b67b7e0-c77d-4ebd-9206-8265c9026c5f",
+          "id": "7d52363d-7491-407e-8b89-ed79494808e0",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -358,7 +358,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "fe4572a9-a2ff-4587-b21e-9cd27ac16a0e",
+          "id": "0db78571-83da-47bb-840c-53a79b833d2d",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -393,7 +393,7 @@
       "event": []
     },
     {
-      "id": "69e3c26b-b90f-4640-ae49-90fb2ea657e6",
+      "id": "4f3a846b-da45-4c6f-93d7-59115a8d7cfb",
       "name": "Fetch operating hours by id",
       "request": {
         "name": "Fetch operating hours by id",
@@ -426,7 +426,7 @@
       },
       "response": [
         {
-          "id": "413507cd-3057-442a-91f0-aeccf9cb4cd0",
+          "id": "f0f7f5de-5ac6-4f97-954e-deeabb1d75ec",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -453,12 +453,12 @@
               "value": "application/json"
             }
           ],
-          "body": "{\n \"success\": true,\n \"result\": {\n  \"entityId\": \"string\",\n  \"entityType\": 1,\n  \"entityETag\": \"string\",\n  \"timeZoneId\": \"string\",\n  \"operatingHours\": [\n   {\n    \"paymentMethodIds\": [\n     0\n    ],\n    \"permittedContext\": {\n     \"vehicleTypeId\": 0,\n     \"activityTypeId\": 0,\n     \"fuelTypeId\": 0,\n     \"permits\": [\n      {\n       \"permitTypeId\": 0\n      }\n     ],\n     \"co2Emissions\": 0,\n     \"vehicleYear\": 0,\n     \"engineSize\": 0,\n     \"euroStandardId\": 0\n    },\n    \"openPeriods\": [\n     {\n      \"start\": \"2026-11-26\",\n      \"end\": \"2026-11-26\",\n      \"date\": \"2020-01-20\",\n      \"status\": 1\n     }\n    ]\n   }\n  ],\n  \"notApplicableOperatingHours\": [\n   {\n    \"paymentMethodIds\": [\n     0\n    ],\n    \"requirements\": {\n     \"vehicleTypeIds\": [\n      0\n     ],\n     \"activityTypeIds\": [\n      0\n     ],\n     \"fuelTypeIds\": [\n      0\n     ],\n     \"permits\": [\n      {\n       \"permitTypeId\": 0\n      }\n     ],\n     \"co2Emissions\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"vehicleYears\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"engineSize\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"minimumEuroStandardId\": 0\n    },\n    \"openPeriods\": [\n     {\n      \"start\": \"2026-11-26\",\n      \"end\": \"2026-11-26\",\n      \"date\": \"2020-01-20\",\n      \"status\": 1\n     }\n    ]\n   }\n  ],\n  \"applicableOperatingHoursDetail\": [\n   {\n    \"paymentMethodIds\": [\n     0\n    ],\n    \"requirements\": {\n     \"vehicleTypeIds\": [\n      0\n     ],\n     \"activityTypeIds\": [\n      0\n     ],\n     \"fuelTypeIds\": [\n      0\n     ],\n     \"permits\": [\n      {\n       \"permitTypeId\": 0\n      }\n     ],\n     \"co2Emissions\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"vehicleYears\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"engineSize\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"minimumEuroStandardId\": 0\n    },\n    \"openPeriods\": [\n     {\n      \"start\": \"2026-11-26\",\n      \"end\": \"2026-11-26\",\n      \"date\": \"2020-01-20\",\n      \"status\": 1\n     }\n    ]\n   }\n  ],\n  \"closedPeriods\": [\n   {\n    \"start\": \"2020-01-20T00:00:00.0000000+00:00\",\n    \"end\": \"2020-01-20T00:00:00.0000000+00:00\"\n   }\n  ]\n }\n}",
+          "body": "{\n \"success\": true,\n \"result\": {\n  \"entityId\": \"string\",\n  \"entityType\": 1,\n  \"entityETag\": \"string\",\n  \"timeZoneId\": \"string\",\n  \"operatingHours\": [\n   {\n    \"paymentMethodIds\": [\n     0\n    ],\n    \"permittedContext\": {\n     \"vehicleTypeId\": 0,\n     \"activityTypeId\": 0,\n     \"fuelTypeId\": 0,\n     \"permits\": [\n      {\n       \"permitTypeId\": 0\n      }\n     ],\n     \"co2Emissions\": 0,\n     \"vehicleYear\": 0,\n     \"engineSize\": 0,\n     \"euroStandardId\": 0\n    },\n    \"openPeriods\": [\n     {\n      \"start\": \"2026-11-30\",\n      \"end\": \"2026-11-30\",\n      \"date\": \"2020-01-20\",\n      \"status\": 1\n     }\n    ]\n   }\n  ],\n  \"notApplicableOperatingHours\": [\n   {\n    \"paymentMethodIds\": [\n     0\n    ],\n    \"requirements\": {\n     \"vehicleTypeIds\": [\n      0\n     ],\n     \"activityTypeIds\": [\n      0\n     ],\n     \"fuelTypeIds\": [\n      0\n     ],\n     \"permits\": [\n      {\n       \"permitTypeId\": 0\n      }\n     ],\n     \"co2Emissions\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"vehicleYears\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"engineSize\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"minimumEuroStandardId\": 0\n    },\n    \"openPeriods\": [\n     {\n      \"start\": \"2026-11-30\",\n      \"end\": \"2026-11-30\",\n      \"date\": \"2020-01-20\",\n      \"status\": 1\n     }\n    ]\n   }\n  ],\n  \"applicableOperatingHoursDetail\": [\n   {\n    \"paymentMethodIds\": [\n     0\n    ],\n    \"requirements\": {\n     \"vehicleTypeIds\": [\n      0\n     ],\n     \"activityTypeIds\": [\n      0\n     ],\n     \"fuelTypeIds\": [\n      0\n     ],\n     \"permits\": [\n      {\n       \"permitTypeId\": 0\n      }\n     ],\n     \"co2Emissions\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"vehicleYears\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"engineSize\": {\n      \"start\": 0,\n      \"end\": 0\n     },\n     \"minimumEuroStandardId\": 0\n    },\n    \"openPeriods\": [\n     {\n      \"start\": \"2026-11-30\",\n      \"end\": \"2026-11-30\",\n      \"date\": \"2020-01-20\",\n      \"status\": 1\n     }\n    ]\n   }\n  ],\n  \"closedPeriods\": [\n   {\n    \"start\": \"2020-01-20T00:00:00.0000000+00:00\",\n    \"end\": \"2020-01-20T00:00:00.0000000+00:00\"\n   }\n  ]\n }\n}",
           "cookie": [],
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "b70d39db-eade-4085-a1a7-5e3d76f4de2d",
+          "id": "110eb5e5-123d-40a6-86fc-8931ea7eee8e",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -490,7 +490,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "141eae9c-39fe-4cf6-8223-9325d69323c1",
+          "id": "c53c2c14-d54b-494c-b183-af0cbb9fe6f2",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -522,7 +522,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "451be9ba-ce0c-40e5-844b-b0545808ecd6",
+          "id": "a61a45c5-29f7-44dd-b992-5bfb61c1db8c",
           "name": "Not Found",
           "originalRequest": {
             "url": {
@@ -554,7 +554,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "061cbeb0-58e8-4bff-b58f-7a00b4dec26a",
+          "id": "9f7737ba-31cc-4239-98f2-735ea340fb4b",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -589,7 +589,7 @@
       "event": []
     },
     {
-      "id": "09d1f376-d3ab-40fb-8a99-88a3ec0310b3",
+      "id": "edf5be6f-d2ee-4134-b9c7-ed7f2d397d2f",
       "name": "Fetch operating hours by ids",
       "request": {
         "name": "Fetch operating hours by ids",
@@ -622,7 +622,7 @@
       },
       "response": [
         {
-          "id": "1f9b7db5-d01c-49a3-b4d4-acd453937b51",
+          "id": "b089f20b-76fe-424d-bcc7-ee47dcb1859f",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -649,12 +649,12 @@
               "value": "application/json"
             }
           ],
-          "body": "{\n \"success\": true,\n \"result\": [\n  {\n   \"entityId\": \"string\",\n   \"entityType\": 1,\n   \"entityETag\": \"string\",\n   \"timeZoneId\": \"string\",\n   \"operatingHours\": [\n    {\n     \"paymentMethodIds\": [\n      0\n     ],\n     \"permittedContext\": {\n      \"vehicleTypeId\": 0,\n      \"activityTypeId\": 0,\n      \"fuelTypeId\": 0,\n      \"permits\": [\n       {\n        \"permitTypeId\": 0\n       }\n      ],\n      \"co2Emissions\": 0,\n      \"vehicleYear\": 0,\n      \"engineSize\": 0,\n      \"euroStandardId\": 0\n     },\n     \"openPeriods\": [\n      {\n       \"start\": \"2026-11-26\",\n       \"end\": \"2026-11-26\",\n       \"date\": \"2020-01-20\",\n       \"status\": 1\n      }\n     ]\n    }\n   ],\n   \"notApplicableOperatingHours\": [\n    {\n     \"paymentMethodIds\": [\n      0\n     ],\n     \"requirements\": {\n      \"vehicleTypeIds\": [\n       0\n      ],\n      \"activityTypeIds\": [\n       0\n      ],\n      \"fuelTypeIds\": [\n       0\n      ],\n      \"permits\": [\n       {\n        \"permitTypeId\": 0\n       }\n      ],\n      \"co2Emissions\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"vehicleYears\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"engineSize\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"minimumEuroStandardId\": 0\n     },\n     \"openPeriods\": [\n      {\n       \"start\": \"2026-11-26\",\n       \"end\": \"2026-11-26\",\n       \"date\": \"2020-01-20\",\n       \"status\": 1\n      }\n     ]\n    }\n   ],\n   \"applicableOperatingHoursDetail\": [\n    {\n     \"paymentMethodIds\": [\n      0\n     ],\n     \"requirements\": {\n      \"vehicleTypeIds\": [\n       0\n      ],\n      \"activityTypeIds\": [\n       0\n      ],\n      \"fuelTypeIds\": [\n       0\n      ],\n      \"permits\": [\n       {\n        \"permitTypeId\": 0\n       }\n      ],\n      \"co2Emissions\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"vehicleYears\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"engineSize\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"minimumEuroStandardId\": 0\n     },\n     \"openPeriods\": [\n      {\n       \"start\": \"2026-11-26\",\n       \"end\": \"2026-11-26\",\n       \"date\": \"2020-01-20\",\n       \"status\": 1\n      }\n     ]\n    }\n   ],\n   \"closedPeriods\": [\n    {\n     \"start\": \"2020-01-20T00:00:00.0000000+00:00\",\n     \"end\": \"2020-01-20T00:00:00.0000000+00:00\"\n    }\n   ]\n  }\n ]\n}",
+          "body": "{\n \"success\": true,\n \"result\": [\n  {\n   \"entityId\": \"string\",\n   \"entityType\": 1,\n   \"entityETag\": \"string\",\n   \"timeZoneId\": \"string\",\n   \"operatingHours\": [\n    {\n     \"paymentMethodIds\": [\n      0\n     ],\n     \"permittedContext\": {\n      \"vehicleTypeId\": 0,\n      \"activityTypeId\": 0,\n      \"fuelTypeId\": 0,\n      \"permits\": [\n       {\n        \"permitTypeId\": 0\n       }\n      ],\n      \"co2Emissions\": 0,\n      \"vehicleYear\": 0,\n      \"engineSize\": 0,\n      \"euroStandardId\": 0\n     },\n     \"openPeriods\": [\n      {\n       \"start\": \"2026-11-30\",\n       \"end\": \"2026-11-30\",\n       \"date\": \"2020-01-20\",\n       \"status\": 1\n      }\n     ]\n    }\n   ],\n   \"notApplicableOperatingHours\": [\n    {\n     \"paymentMethodIds\": [\n      0\n     ],\n     \"requirements\": {\n      \"vehicleTypeIds\": [\n       0\n      ],\n      \"activityTypeIds\": [\n       0\n      ],\n      \"fuelTypeIds\": [\n       0\n      ],\n      \"permits\": [\n       {\n        \"permitTypeId\": 0\n       }\n      ],\n      \"co2Emissions\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"vehicleYears\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"engineSize\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"minimumEuroStandardId\": 0\n     },\n     \"openPeriods\": [\n      {\n       \"start\": \"2026-11-30\",\n       \"end\": \"2026-11-30\",\n       \"date\": \"2020-01-20\",\n       \"status\": 1\n      }\n     ]\n    }\n   ],\n   \"applicableOperatingHoursDetail\": [\n    {\n     \"paymentMethodIds\": [\n      0\n     ],\n     \"requirements\": {\n      \"vehicleTypeIds\": [\n       0\n      ],\n      \"activityTypeIds\": [\n       0\n      ],\n      \"fuelTypeIds\": [\n       0\n      ],\n      \"permits\": [\n       {\n        \"permitTypeId\": 0\n       }\n      ],\n      \"co2Emissions\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"vehicleYears\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"engineSize\": {\n       \"start\": 0,\n       \"end\": 0\n      },\n      \"minimumEuroStandardId\": 0\n     },\n     \"openPeriods\": [\n      {\n       \"start\": \"2026-11-30\",\n       \"end\": \"2026-11-30\",\n       \"date\": \"2020-01-20\",\n       \"status\": 1\n      }\n     ]\n    }\n   ],\n   \"closedPeriods\": [\n    {\n     \"start\": \"2020-01-20T00:00:00.0000000+00:00\",\n     \"end\": \"2020-01-20T00:00:00.0000000+00:00\"\n    }\n   ]\n  }\n ]\n}",
           "cookie": [],
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "7cd05e3d-dea4-42d8-88e4-c678d4bc502c",
+          "id": "3a1eb677-bf23-4764-a3c2-7906f7582391",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -686,7 +686,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "6d857dce-51ed-4b52-a693-e2b732a8c69b",
+          "id": "426e67fc-7ed8-41cb-9b94-64ff6d3e3af2",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -718,7 +718,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "4be61da2-2c39-46fd-a791-f88b634fa041",
+          "id": "23d63e9a-55df-414b-b801-e30dca325bd1",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -753,7 +753,7 @@
       "event": []
     },
     {
-      "id": "cc707dec-9ea5-4db9-95b9-9755d3a64c06",
+      "id": "832677f1-a429-4f72-a722-8cdc97f25cf3",
       "name": "Fetch a parking Entity by ID",
       "request": {
         "name": "Fetch a parking Entity by ID",
@@ -786,7 +786,7 @@
       },
       "response": [
         {
-          "id": "1f6f4910-7862-4f15-bb4e-297fda0941d4",
+          "id": "ba03b1b0-7bfc-4d78-b35a-9b78c7cd3d5d",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -818,7 +818,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "94c44628-5c47-4b28-941e-0dc76861eb80",
+          "id": "3d804c50-5837-43d3-b4d1-ef7b72b15d7e",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -850,7 +850,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "916a2daf-e12f-496a-836f-99bd9ffa7c2c",
+          "id": "e9361ca7-3a9e-4b3e-b620-adb58474e528",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -882,7 +882,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "ccbaa452-cf2e-4e9f-9358-8e1341257da4",
+          "id": "6f31bf38-9ecb-4613-930a-826cd1966fb5",
           "name": "Not Found",
           "originalRequest": {
             "url": {
@@ -914,7 +914,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "e8f03523-bc38-4abd-bd0f-7694e63fb680",
+          "id": "ccf4e18b-8523-43b5-81d2-70fae49eb43a",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -949,7 +949,7 @@
       "event": []
     },
     {
-      "id": "d1dd1f8f-6b9b-4345-b22c-b0e4f26ae96f",
+      "id": "9e601d65-fa6a-46ee-b8c3-3f784a92ca45",
       "name": "Fetch a parking quote by id",
       "request": {
         "name": "Fetch a parking quote by id",
@@ -982,7 +982,7 @@
       },
       "response": [
         {
-          "id": "9b8a650e-64ee-496c-b1d9-f36e5e88091f",
+          "id": "0b2c49c4-2d97-437c-8b65-2e201eea5514",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -1014,7 +1014,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "5682dc83-bf96-4938-a4a8-ac975847ede6",
+          "id": "1c217cac-39fd-4aed-abdd-fd10386d6840",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -1046,7 +1046,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "13a5fb5c-8c78-47a7-8100-614d3a556892",
+          "id": "a0b69c0b-d949-4bc9-a07b-3b3b9c8ed14d",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -1078,7 +1078,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "c8989ab3-0894-4d8d-89a9-934346df07b9",
+          "id": "23aac6d5-4f52-475f-a342-41d3caf127ae",
           "name": "Not Found",
           "originalRequest": {
             "url": {
@@ -1110,7 +1110,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "5695dd7c-cda1-4d5a-9ac5-3370e40c4ac5",
+          "id": "8e932f46-58b8-4099-9283-88b62fb32b7f",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -1145,7 +1145,7 @@
       "event": []
     },
     {
-      "id": "2d247dd8-3890-4a3e-b832-0140dbc74969",
+      "id": "ca999467-53f2-44ad-bff5-6b84553cedd7",
       "name": "Fetch parking quotes by ids",
       "request": {
         "name": "Fetch parking quotes by ids",
@@ -1178,7 +1178,7 @@
       },
       "response": [
         {
-          "id": "9c016148-61d3-4cf3-aa0a-2f84b0935619",
+          "id": "bc0b4c37-8b8f-4ab8-a026-0059ff33de84",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -1210,7 +1210,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "14ecfc11-57b4-49ba-8ca0-2f5491fdb626",
+          "id": "ea7ac54f-d698-4243-9d95-0cb52a415101",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -1242,7 +1242,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "94f7b4a3-4d2b-467b-a986-5e5247a138e9",
+          "id": "087aecb1-9a58-42cc-bd82-744148eb06c6",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -1274,7 +1274,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "0a5147be-f391-40e6-9f5b-7f15a3ee5ce2",
+          "id": "c9d35a60-228b-4f36-9e1b-2b5f528d027c",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -1309,7 +1309,7 @@
       "event": []
     },
     {
-      "id": "c94c25a0-5aad-49ff-8a52-ed0cae4cad44",
+      "id": "6dc89746-3fa3-4b36-ba4a-e915f54722ce",
       "name": "Fetch payment providers by parking entity ID",
       "request": {
         "name": "Fetch payment providers by parking entity ID",
@@ -1342,7 +1342,7 @@
       },
       "response": [
         {
-          "id": "6187d7a5-92ec-4e34-b4c3-31a8d1b70019",
+          "id": "a8a158f5-7ad0-4740-bc6b-cbf5ca88611f",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -1374,7 +1374,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "98b39642-af7a-460b-826a-ca93a0309fa6",
+          "id": "50bdaf72-5cc4-4482-bcfd-59d0c73b5150",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -1406,7 +1406,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "c93aafbb-6317-4012-83e3-1a8ff63606ac",
+          "id": "c4e3f166-4cec-4015-a66b-1a7c2c002e2b",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -1438,7 +1438,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "8cf4938a-fffb-4df2-ada0-230989b46d85",
+          "id": "275912a8-f780-44d4-affa-7cf116f8d171",
           "name": "Not Found",
           "originalRequest": {
             "url": {
@@ -1470,7 +1470,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "b98f9a99-6587-4f1a-a6c3-47defb2fa947",
+          "id": "aa53c26a-c69f-4c88-9289-797e93a41c34",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -1505,7 +1505,7 @@
       "event": []
     },
     {
-      "id": "fdc8e3c9-736b-4ab7-9fed-f316d71864d4",
+      "id": "34e14641-0aab-4780-937d-f5c2b2b60e22",
       "name": "Fetch a zone by ID",
       "request": {
         "name": "Fetch a zone by ID",
@@ -1538,7 +1538,7 @@
       },
       "response": [
         {
-          "id": "91e4c35c-0ab5-4121-b7dc-1defdf020c80",
+          "id": "b4e4de8a-63b9-471b-b6e8-925ed6513692",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -1570,7 +1570,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "694b0cb0-c70a-43f0-aab2-e6261ca992f9",
+          "id": "8955dcb8-c7a3-4fd5-b195-8efd2f7a1091",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -1602,7 +1602,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "867e46dc-f8dc-4955-8157-b406d418e016",
+          "id": "a76b7eb1-7b88-4b73-a785-104efa4da538",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -1634,7 +1634,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "14c0c0b1-3a8e-4615-996d-73a0fa4e8af0",
+          "id": "a0b3e5d2-1b68-4848-8c0d-665c322d7c79",
           "name": "Not Found",
           "originalRequest": {
             "url": {
@@ -1666,7 +1666,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "97cbabf0-3c99-4475-bf22-5d0abee9faec",
+          "id": "7683c4d5-de37-4baf-87bc-5004f804118d",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -1701,7 +1701,7 @@
       "event": []
     },
     {
-      "id": "72d89bac-a388-46e4-98a1-4f3f9c78b48a",
+      "id": "01755f58-6377-4055-b04e-8bd79a024f88",
       "name": "Fetch zone default rules by id",
       "request": {
         "name": "Fetch zone default rules by id",
@@ -1734,7 +1734,7 @@
       },
       "response": [
         {
-          "id": "bda1005e-e796-4f54-b778-4f1acdbecb2a",
+          "id": "088bcd06-8ecf-4a4b-9264-65fe27a6b895",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -1766,7 +1766,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "44c4ccb9-851e-40a9-a579-35c0394d1205",
+          "id": "8ca95d12-027e-4bb4-8e10-20cb24e94cd5",
           "name": "Bad Request",
           "originalRequest": {
             "url": {
@@ -1798,7 +1798,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "6b60449a-8015-48f4-8e3c-a53ac542aa64",
+          "id": "d337a3b2-bbe9-4d7d-84d3-6c474fd54859",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -1830,7 +1830,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "b2e69161-4965-4c55-a68b-745766b96598",
+          "id": "870d2efe-355a-486e-838e-35607ec243ec",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -1862,7 +1862,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "eb5cdc3b-69f7-4096-a402-235c41c898d3",
+          "id": "072a598e-04e3-4b08-a547-2ee6a9d6ae72",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -1897,7 +1897,7 @@
       "event": []
     },
     {
-      "id": "3f1bd86e-ed8c-44bc-9ef9-2ec58a6e5197",
+      "id": "1e15a7c2-ae33-48f6-a6e9-b67dedf87292",
       "name": "Find authority ids by viewport",
       "request": {
         "name": "Find authority ids by viewport",
@@ -1930,7 +1930,7 @@
       },
       "response": [
         {
-          "id": "1ab9c5d3-9436-4f6c-a348-59775fbffc38",
+          "id": "3e091929-f310-4dab-a134-1f6d89104e8b",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -1962,7 +1962,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "9a3298c2-d2e0-48d6-a3b9-08a31146e179",
+          "id": "4c1df35d-076f-4a3f-a26b-4592b9f20e01",
           "name": "Bad Request",
           "originalRequest": {
             "url": {
@@ -1994,7 +1994,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "f44755ff-a0de-49dd-a405-6582ec6853ca",
+          "id": "fc19b4a4-e028-488b-9114-315e5e236090",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -2026,7 +2026,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "ee5e5cec-a768-4bd3-b605-a81507c14b65",
+          "id": "10d38784-2b28-462c-b519-fe411349508f",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -2058,7 +2058,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "af9d0a26-a57b-4cbd-be22-1f82d8a2949d",
+          "id": "d880bfd4-59fa-4828-a72a-9facf4782961",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -2093,7 +2093,7 @@
       "event": []
     },
     {
-      "id": "a13f558b-3db7-4321-b5f0-2617438fb0f7",
+      "id": "1b5d7a1d-4025-4e5f-89c3-2d20a1cc1cc5",
       "name": "Find parking entities by centre and viewport size",
       "request": {
         "name": "Find parking entities by centre and viewport size",
@@ -2126,7 +2126,7 @@
       },
       "response": [
         {
-          "id": "eef8273c-7686-4b3b-98e7-3a04f489ffcf",
+          "id": "887a8428-1d03-4a3d-822b-8a9c75a42c9b",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -2158,7 +2158,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "6ac3d95d-a457-4022-9a4f-da59715c61af",
+          "id": "f37c66b6-9467-46d4-8308-df0b4ffac93c",
           "name": "Bad Request",
           "originalRequest": {
             "url": {
@@ -2190,7 +2190,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "b4de3a20-2b0e-44d3-a598-5477b6435347",
+          "id": "93bab3a8-9e52-472e-95df-50993ad7cd2c",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -2222,7 +2222,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "687a51c6-5135-47a1-b0fe-22109ab317a4",
+          "id": "0bf652a4-83da-4e7d-813a-aa9da17a815e",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -2254,7 +2254,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "016e5152-2bdd-43c7-8709-3ef4d0f2425e",
+          "id": "a1255a66-5395-4513-a67f-4447e2ce2d15",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -2289,7 +2289,7 @@
       "event": []
     },
     {
-      "id": "04aad91b-3a0d-45d5-9954-6a4673b9d683",
+      "id": "829ec9fb-e695-4f3e-affa-1aedfe30fead",
       "name": "Find parking entities by viewport",
       "request": {
         "name": "Find parking entities by viewport",
@@ -2322,7 +2322,7 @@
       },
       "response": [
         {
-          "id": "781fbea9-ee44-4fe8-acda-d027189bbc96",
+          "id": "a0991425-5804-4065-a06f-6fd4a74d45d6",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -2354,7 +2354,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "c4fa60df-65ba-437c-971b-9ae2033f6ed0",
+          "id": "86fa93d4-188a-473f-9400-0d376ad85781",
           "name": "Bad Request",
           "originalRequest": {
             "url": {
@@ -2386,7 +2386,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "4acdebb7-b472-4d97-aa41-7c45b2642cce",
+          "id": "3e075ddd-31f4-4d09-8b1b-59d05dfd656d",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -2418,7 +2418,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "8420b976-d6dc-4ed8-a222-f4d69111e429",
+          "id": "47bb11cf-b3d7-4373-9ce1-ef08996e2a69",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -2450,7 +2450,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "bea1e5e3-14d2-49b2-9df0-76795aee48da",
+          "id": "2ad8cfae-7f97-4f7f-87da-7ada561878e2",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -2485,7 +2485,7 @@
       "event": []
     },
     {
-      "id": "0f512c81-4017-4497-9343-99242e866f1f",
+      "id": "18829a3d-231c-4ed4-a7a7-1402c0e8a67f",
       "name": "Find parking quotes by centre and viewport size",
       "request": {
         "name": "Find parking quotes by centre and viewport size",
@@ -2518,7 +2518,7 @@
       },
       "response": [
         {
-          "id": "239fff71-b323-41d4-8f4e-e939b15e51e0",
+          "id": "c160d6e3-b2a7-4de9-8ce6-6b899dfbb35f",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -2550,7 +2550,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "a5528039-02b8-41f0-bec5-8b1a4277111f",
+          "id": "46cc2811-d925-4c36-82d5-1e3b7099687e",
           "name": "Bad Request",
           "originalRequest": {
             "url": {
@@ -2582,7 +2582,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "82e535f3-54b0-4bfb-bc39-8a16599204f1",
+          "id": "f9f62a54-a4e5-40e6-9d02-2349539ed58f",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -2614,7 +2614,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "fe27d587-ae1a-433c-ad30-d5304468476f",
+          "id": "8d5214c2-5559-4c91-8738-0ced42280d02",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -2646,7 +2646,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "c8883fc8-90ff-4f60-9d68-2a5ae0c31840",
+          "id": "22a1cc91-04e7-460d-b4fb-f28d4cc30f4a",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -2681,7 +2681,7 @@
       "event": []
     },
     {
-      "id": "9062e8c2-8de8-491e-9a21-057ffde29306",
+      "id": "dcb53fb6-4c34-49d6-8be5-315dd2321cf2",
       "name": "Find parking quotes by viewport",
       "request": {
         "name": "Find parking quotes by viewport",
@@ -2714,7 +2714,7 @@
       },
       "response": [
         {
-          "id": "c947277f-dbd6-409e-909a-3de27229cb4e",
+          "id": "8e720aba-21de-4cf7-a015-ee7c7aa98f15",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -2746,7 +2746,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "c6e6cd51-54e0-47cc-93b5-4c108cfd7b30",
+          "id": "df39de06-4e01-4e41-88d8-38b3d8ed1195",
           "name": "Bad Request",
           "originalRequest": {
             "url": {
@@ -2778,7 +2778,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "5d5e1ffc-7e6f-42f0-bb66-27bf78f8307e",
+          "id": "4ed604f8-d1d8-4b1f-9d08-23e3c2a9d836",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -2810,7 +2810,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "326e64d0-8c50-4107-9629-16643f57970e",
+          "id": "63f228a6-9047-47ad-a44b-d3119a357c4e",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -2842,7 +2842,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "931648f4-57c8-43dd-9e94-37cd950ffbea",
+          "id": "84151542-f981-47ac-9f22-8b0d8c940e60",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -2877,7 +2877,7 @@
       "event": []
     },
     {
-      "id": "758ecbb2-16c8-4c4e-a75f-e25cc57a7d84",
+      "id": "51399f66-4fa7-4491-8882-2ccf31840bb4",
       "name": "Find zone default rules by viewport",
       "request": {
         "name": "Find zone default rules by viewport",
@@ -2910,7 +2910,7 @@
       },
       "response": [
         {
-          "id": "48e490ca-9e09-4735-b30d-8a20cc11f0e5",
+          "id": "1f61894c-a922-4f54-97b8-a06840bf23d9",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -2942,7 +2942,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "59c88ab9-a9f5-4bd8-8b47-b9724d3b9886",
+          "id": "3c276121-c717-4166-a0b1-1d3a0c96f209",
           "name": "Bad Request",
           "originalRequest": {
             "url": {
@@ -2974,7 +2974,7 @@
           "_postman_previewlanguage": "json"
         },
         {
-          "id": "ad2f127a-62c5-4591-8a50-bcfe3829c78e",
+          "id": "63366c15-83c1-40ae-9715-e9c5919d9897",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -3006,7 +3006,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "08549476-1dfa-4e98-a6c7-ab6fa22c4398",
+          "id": "bfd50b2e-83ec-4c74-b8a9-79c0ec77a8a1",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -3038,7 +3038,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "10dfed4d-d86a-405c-b8b6-8f2f911fc4f1",
+          "id": "fa319fb4-b2c8-4429-9197-4775c3879cf2",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -3073,7 +3073,7 @@
       "event": []
     },
     {
-      "id": "54423ac4-51db-4148-98c1-ff1d39246fa0",
+      "id": "60f4e027-8888-495d-94c9-bffd93bafb15",
       "name": "Ping",
       "request": {
         "name": "Ping",
@@ -3096,7 +3096,7 @@
       },
       "response": [
         {
-          "id": "dc65f4c6-30a9-4552-b6c3-dd6fd6bc6116",
+          "id": "62eb9454-01a1-4f00-8d62-4305a93c3470",
           "name": "OK",
           "originalRequest": {
             "url": {
@@ -3125,7 +3125,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "ef5cf88b-2c76-46be-8f83-ffabd555bf5e",
+          "id": "7ba61b61-4aff-4917-ad5b-9c8cf1fca663",
           "name": "Unauthorized",
           "originalRequest": {
             "url": {
@@ -3154,7 +3154,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "345f8c11-7724-4f34-891e-353aa5558c8a",
+          "id": "37abbd9d-0a80-4d17-b736-68d7ef51e94b",
           "name": "Forbidden",
           "originalRequest": {
             "url": {
@@ -3183,7 +3183,7 @@
           "_postman_previewlanguage": "text"
         },
         {
-          "id": "c78a72b0-238d-48ad-b61b-78b002d9742d",
+          "id": "67d0d915-2606-4cc6-88a1-93b0292af0f9",
           "name": "Too many requests",
           "originalRequest": {
             "url": {
@@ -3239,7 +3239,7 @@
     ]
   },
   "info": {
-    "_postman_id": "1a706d43-cd6d-4533-9c14-d5ffb7e2a445",
+    "_postman_id": "ebe07ec0-b576-4958-902e-ee38c781fa53",
     "name": "Explorer (v1.0|LIVE|Public)",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "description": {
